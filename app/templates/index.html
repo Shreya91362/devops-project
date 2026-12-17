@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ app_name }}</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: white;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+        }
+
+        .status {
+            text-align: center;
+            color: #4ade80;
+            margin: 30px;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .value {
+            font-size: 32px;
+            color: #38bdf8;
+        }
+
+        progress {
+            width: 100%;
+            height: 15px;
+            accent-color: #38bdf8;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>{{ app_name }}</h1>
+
+    <p class="subtitle">
+        DevOps Infrastructure Monitoring Dashboard
+    </p>
+
+    <h3 class="status">● Application is running</h3>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2>CPU Usage</h2>
+            <p class="value">{{ cpu }}%</p>
+            <progress value="{{ cpu }}" max="100"></progress>
+        </div>
+
+        <div class="card">
+            <h2>Memory Usage</h2>
+            <p class="value">{{ memory }}%</p>
+            <progress value="{{ memory }}" max="100"></progress>
+        </div>
+
+        <div class="card">
+            <h2>Disk Usage</h2>
+            <p class="value">{{ disk }}%</p>
+            <progress value="{{ disk }}" max="100"></progress>
+        </div>
+
+        <div class="card">
+            <h2>Server Uptime</h2>
+            <p class="value">{{ uptime }}</p>
+        </div>
+
+    </div>
+
+    <footer>
+        DevOps End Term Project | Vijaybhoomi University
+    </footer>
+
+</body>
+</html>
