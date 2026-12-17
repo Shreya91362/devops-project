@@ -1,0 +1,22 @@
+[Unit]
+Description=Server Health Monitoring Web Application
+After=network.target
+
+[Service]
+Type=simple
+User=webapp
+Group=webapp
+WorkingDirectory=/opt/webapp
+EnvironmentFile=/etc/webapp/webapp.env
+
+ExecStart=/opt/webapp/venv/bin/gunicorn --workers ${WORKERS} --bind ${APP_HOST}:${APP_PORT} app:app
+
+Restart=on-failure
+RestartSec=5
+
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
+
