@@ -1,3 +1,4 @@
 # Deployment Summary
 
-Deployment status: Under development.
+Deployment status: Successfully deployed using Gunicorn and Nginx.
+
