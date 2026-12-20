@@ -1,5 +1,3 @@
 # Deployment Summary
 
-Deployment status: Automated monitoring and health checks are operational.
-Deployment status: Successfully deployed using Gunicorn and Nginx.
-
+Deployment status: Successfully deployed using Gunicorn and Nginx, with automated monitoring and health checks operational.
